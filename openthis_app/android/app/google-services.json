@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "123456789012",
+    "firebase_url": "https://openthis-app-default-rtdb.firebaseio.com",
+    "project_id": "openthis-app",
+    "storage_bucket": "openthis-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:abcdef1234567890",
+        "android_client_info": {
+          "package_name": "com.example.openthis_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "921607312077-stvu569k9fh4abmoj7f523mejqr62spq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.openthis_app",
+            "certificate_hash": "abcdefghijklmnopqrstuvwxyz1234567890abcd"
+          }
+        },
+        {
+          "client_id": "921607312077-stvu569k9fh4abmoj7f523mejqr62spq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyKeyForTestingPurposesOnly-Replace"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "921607312077-stvu569k9fh4abmoj7f523mejqr62spq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
